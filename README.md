@@ -5,6 +5,10 @@ Problem: Many university students begin their newfound independence not knowing 
 
 Solution: Will be updated soon. 
 
+    Core Features:
+
+    User Flow:
+
 Created by @attpoojani and @NexForm3D
 
 Project started 15/12/2026.
@@ -14,3 +18,5 @@ Demo Link: Will be updated soon
 Live Link: Will be updated soon
 
 Language Used: Python
+
+Tech Stack:
