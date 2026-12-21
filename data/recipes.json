@@ -1,0 +1,30 @@
+
+[
+    {
+        "title": "Budget Student Pancakes",
+        "description": "Cheap and easy pancakes.",
+        "instructions": "Mix ingredients and cook in a pan.",
+        "prep_time": 10,
+        "difficulty": "Easy",
+        "servings": 2,
+        "category": "Breakfast",
+        "author": "StudentChef",
+        "ingredients": [
+            {
+                "name": "Flour",
+                "quantity": 100,
+                "unit": "g"
+            },
+            {
+                "name": "Milk",
+                "quantity": 150,
+                "unit": "ml"
+            },
+            {
+                "name": "Egg",
+                "quantity": 1,
+                "unit": "piece"
+            }
+        ]
+    }
+]
