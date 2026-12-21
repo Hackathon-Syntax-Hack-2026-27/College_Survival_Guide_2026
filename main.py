@@ -1,3 +1,7 @@
+# Code Created By: attpoojani
+# Started developing 20/12/2026
+# Note to Self: remove long comments that aren't abstraction once complete 
+
 # Import statements
 import math
 import flet as ft
